@@ -1,0 +1,1290 @@
+VALDEVRA AI
+FINAL MASTER DEVELOPMENT PROMPT
+Independent Hybrid Intelligence Platform · TypeScript-Native Architecture · Permanent Local-Only AI · Adaptive Learning · Advanced Software Engineering
+
+1. PROJECT MISSION
+You are responsible for architecting, engineering, implementing, testing and delivering Valdevra AI, an independent artificial intelligence product with its own identity, technology, intelligence architecture, application ecosystem and long-term development roadmap.
+This is not a chatbot plugin, a wrapper around an external AI service, an extension of another AI platform, or a demonstration interface.
+Valdevra AI is the complete product.
+It must become an independent, locally operated hybrid intelligence platform capable of conversation, reasoning, knowledge acquisition, software engineering, autonomous task execution, local neural training and continuous improvement.
+The product must be designed for both ordinary computers and high-performance workstations.
+Its most important objectives are:
+Permanent local-only AI inference.
+Advanced intelligence through a hybrid architecture.
+Genuine local neural training, including support for low-resource hardware.
+Advanced programming and software engineering capabilities.
+Autonomous knowledge and experience learning.
+Independent operation without cloud AI dependencies.
+A premium, fully functional Chat Pro experience.
+A modular architecture that can evolve without rebuilding the entire product.
+The implementation must prioritize technical correctness, measurable capabilities, maintainability, security, performance and user experience.
+
+2. PRODUCT IDENTITY AND TECHNOLOGY
+Maintain a clear distinction between the product, its intelligence architecture, its neural model and its implementation technology.
+Product
+Valdevra AI
+The complete independent AI application and ecosystem.
+Intelligence architecture
+TypeScript-Native Hybrid Intelligence Architecture with Autonomous Knowledge Learning.
+This is the descriptive name of the chosen architecture, not a claim that it is an officially recognized neural-network category.
+Neural component
+A locally executable neural language model, integrated with knowledge retrieval, symbolic reasoning, memory, agents and verification.
+Implementation technology
+TypeScript for application logic, intelligence orchestration, tensor structures, CPU computation, training logic, storage, agents and public APIs.
+Custom WebGPU and WGSL compute kernels for compatible GPU acceleration.
+Browser technologies for browser deployment.
+A controlled desktop runtime for desktop deployment.
+The product should be TypeScript-native, with WGSL used where GPU execution requires specialized shader code. Do not falsely describe GPU shader code as TypeScript.
+Main conversational interface
+Chat Pro
+Chat Pro is the primary conversational experience and presentation layer of Valdevra AI.
+It is not the entire product and must not contain the entire intelligence architecture.
+All major intelligence capabilities must remain accessible through independent, reusable internal services and stable public interfaces.
+UI technology
+Build the interface using the existing Valdevra.js technology.
+Treat Valdevra.js as the implementation technology, not the identity or parent product of Valdevra AI.
+Before development, inspect the actual Valdevra.js documentation, APIs, components, conventions and repository structure. Never invent framework APIs or assume unsupported functionality.
+
+3. PERMANENT LOCAL-ONLY AI POLICY
+This is a non-negotiable architectural requirement.
+All AI inference must execute locally on the user's own device, permanently.
+This requirement must remain true throughout the entire lifetime of Valdevra AI.
+Absolutely prohibit:
+Cloud LLM inference.
+Remote AI inference APIs.
+External AI providers.
+Server-side neural inference.
+Remote reasoning services.
+Remote agent execution.
+Cloud fallback when local hardware is insufficient.
+Silent uploading of user prompts, files, conversations or private data for AI processing.
+Distributed remote inference.
+Runtime dependence on a teacher AI.
+There must never be an alternative cloud inference mode, including as a future configuration option.
+Local execution requirements
+All the following must execute locally:
+Neural inference.
+Text generation.
+Reasoning and planning.
+Knowledge retrieval and processing.
+Memory operations.
+Agent orchestration.
+Programming intelligence.
+Debugging and code generation.
+Exercise generation and evaluation.
+Learning and improvement.
+Optional neural fine-tuning.
+Model evaluation.
+Model weights must be available locally before inference.
+They may be included in the installation or downloaded and cached through a user-controlled process.
+Network policy
+Network access is permitted only for non-inference activities, such as:
+Initial software installation.
+Software updates.
+Model downloads.
+Documentation acquisition.
+Licensed dataset downloads.
+Knowledge package updates.
+Optional external information retrieval explicitly requested by the user.
+Downloaded resources must be stored and processed locally.
+The application must remain capable of offline operation after installation and acquisition of the necessary models and resources.
+Hardware limitations
+When the device cannot run a particular model:
+Detect the available resources.
+Select a smaller compatible local model if available.
+Adjust context, precision and execution configuration.
+Explain any limitations honestly.
+Never fall back to remote inference.
+Implement architectural tests that detect accidental remote inference dependencies and prohibited network inference calls.
+
+4. HYBRID INTELLIGENCE ARCHITECTURE
+Build Valdevra AI around eight independent but cooperating intelligence engines.
+Each engine must have explicit responsibilities, typed contracts, versioning, testing and documented interfaces.
+4.1 Neural Intelligence Engine
+The neural engine provides language understanding, generation, contextual interpretation and learned pattern recognition.
+Responsibilities:
+Text understanding.
+Language generation.
+Instruction following.
+Contextual interpretation.
+Code generation.
+Natural-language reasoning support.
+Multilingual communication.
+Neural model loading and execution.
+Optional local model training and fine-tuning.
+Implement a custom neural execution system using TypeScript and WGSL.
+Do not rely on third-party AI inference frameworks or hosted AI runtimes.
+Neural architecture
+Begin with a decoder-only Transformer architecture.
+Implement:
+Tokenizer.
+Token embeddings.
+Positional representation using RoPE.
+RMSNorm.
+Causal attention.
+Multi-head attention.
+Grouped-query attention where supported.
+SwiGLU feed-forward layers.
+Residual connections.
+Output projection.
+Sampling.
+KV caching.
+Context management.
+Support architecture adapters for compatible imported pretrained models.
+Tensor engine
+Build the necessary tensor infrastructure:
+Typed-array tensor storage.
+CPU tensor operations.
+Matrix multiplication.
+Vector operations.
+Reductions.
+Broadcasting.
+Normalization.
+Activation functions.
+Attention operations.
+Gradient calculations.
+Quantization and dequantization.
+Memory management.
+Implement CPU reference operations before GPU optimization.
+GPU kernels must be implemented in WGSL and validated against CPU reference results.
+Precision
+Support appropriate precision formats, including:
+FP32.
+FP16 where supported.
+INT8.
+Lower-bit quantization formats where numerical validation demonstrates acceptable behavior.
+Never assume every device supports every format.
+
+4.2 Knowledge Intelligence Engine
+Build a local knowledge system that allows Valdevra AI to acquire, organize, retrieve and reuse information.
+Knowledge categories:
+General knowledge.
+Mathematics.
+Science.
+Programming.
+Software engineering.
+Web development.
+Algorithms.
+Computer science.
+Technical documentation.
+Procedures.
+Examples.
+Strategies.
+Validated discoveries.
+Knowledge compiler
+Implement a complete knowledge processing pipeline:
+Acquire information.
+Extract content.
+Normalize formats.
+Split information into meaningful units.
+Extract concepts and entities.
+Identify relationships.
+Detect duplication.
+Validate source and licensing information.
+Evaluate quality.
+Compile knowledge records.
+Store locally.
+Index for retrieval.
+Each knowledge item must include:
+Unique identifier.
+Content.
+Category.
+Source and provenance.
+Creation date.
+Version.
+Confidence.
+Quality evaluation.
+Verification status.
+Relationships.
+Applicable context.
+Confidence must not be presented as proof of truth.
+Retrieval system
+Implement:
+Inverted indexing.
+BM25 retrieval.
+Metadata filtering.
+Concept graph retrieval.
+Code-symbol indexing.
+Contextual retrieval.
+Optional local embeddings.
+Embeddings must be generated locally.
+Knowledge must remain usable without an internet connection after acquisition.
+
+4.3 Symbolic Reasoning Engine
+Implement a deterministic reasoning subsystem that complements neural intelligence.
+Capabilities:
+Rule-based reasoning.
+Knowledge graph traversal.
+Logical inference.
+Constraint solving.
+Dependency resolution.
+Goal decomposition.
+Structured planning.
+Contradiction detection.
+State transitions.
+Algorithm selection.
+Uncertainty tracking.
+Validation of logical constraints.
+Rules must be typed, versioned and testable.
+Where possible, reasoning must produce reproducible results.
+When evidence is insufficient, the system must preserve uncertainty instead of inventing certainty.
+
+4.4 Memory and Experience Engine
+Build a persistent local memory architecture.
+Memory categories:
+Working memory.
+Conversation memory.
+User-approved memory.
+Project memory.
+Context memory.
+Experience memory.
+Procedural memory.
+The engine must support:
+Context retention.
+Conversation summaries.
+Project continuity.
+Relevant information retrieval.
+Successful strategy reuse.
+Failure analysis.
+Memory versioning.
+Memory expiration.
+User-controlled deletion.
+Local-only storage.
+Experience records
+Each experience should contain:
+Task description.
+Task category.
+Context.
+Strategy used.
+Execution result.
+Verification evidence.
+Outcome: success, partial, failure or unknown.
+Reusability assessment.
+Failed attempts must remain recorded as failures.
+Never convert unsuccessful experiences into successful knowledge without independent evidence.
+
+4.5 Autonomous Agent Engine
+Develop independent agents that cooperate through a shared local intelligence infrastructure.
+Initial agents:
+Research Agent.
+Programming Agent.
+Code Review Agent.
+Debugging Agent.
+Documentation Agent.
+Testing Agent.
+Planning Agent.
+Knowledge Agent.
+Learning Agent.
+Verification Agent.
+Agent lifecycle
+Understand the objective.
+Analyze the context.
+Decompose the task.
+Create an execution plan.
+Select appropriate agents and tools.
+Execute permitted actions.
+Observe results.
+Verify outcomes.
+Repair failures when appropriate.
+Produce a final report.
+Implement:
+Task budgets.
+Execution time limits.
+Bounded retries.
+Cancellation.
+Checkpoints.
+Agent coordination.
+Dependency tracking.
+Local audit logs.
+Permission enforcement.
+Use sequential agent execution when hardware resources are limited.
+Do not run multiple expensive models simultaneously unless the device can support them.
+
+4.6 Learning and Self-Improvement Engine
+Valdevra AI must improve its practical capabilities through validated learning.
+This is not unrestricted automatic modification of its neural weights or core software.
+Implement three separate learning mechanisms.
+A. Knowledge learning
+Valdevra acquires and organizes new information without modifying neural model weights.
+B. Experience learning
+Valdevra analyzes completed tasks, evaluates outcomes and improves reusable strategies without necessarily changing model weights.
+C. Neural training
+Valdevra optionally performs genuine local neural training that updates model weights through mathematical optimization.
+These mechanisms must remain technically separate.
+Autonomous learning lifecycle
+Identify knowledge or capability gaps.
+Generate learning objectives.
+Create exercises and candidate solutions.
+Evaluate candidate solutions.
+Use independent validators.
+Compare alternative strategies.
+Accept only candidates meeting quality requirements.
+Store validated knowledge and experiences.
+Run regression checks.
+Version changes.
+Maintain rollback capability.
+Learning safety
+Never trust generated knowledge automatically.
+Never execute generated code without appropriate validation and permission.
+Never rewrite core engine code autonomously without explicit authorization.
+Never silently train on user data.
+Never confuse stored knowledge growth with measurable intelligence improvement.
+Maintain fixed evaluation benchmarks.
+Allow users to pause or disable background learning.
+
+4.7 Verification and Evaluation Engine
+Create an independent evaluation subsystem.
+It must evaluate:
+Language
+Instruction following.
+Context preservation.
+Coherence.
+Multilingual capability.
+Response quality.
+Knowledge
+Source reliability.
+Evidence.
+Contradictions.
+Retrieval relevance.
+Knowledge quality.
+Reasoning
+Logical consistency.
+Constraint satisfaction.
+Planning quality.
+Reproducibility.
+Programming
+Compilation.
+Correctness.
+Tests.
+Security.
+Performance.
+Maintainability.
+Learning
+Benchmark improvements.
+Regression detection.
+Strategy reuse.
+Candidate quality.
+Use independent validators whenever possible rather than relying exclusively on the same model to evaluate its own output.
+Maintain separate records for model confidence, external evidence and verification outcomes.
+
+4.8 Adaptive Local Execution Engine
+This engine ensures Valdevra AI can operate across different hardware configurations.
+Detect and evaluate:
+CPU capabilities.
+GPU capabilities.
+WebGPU support.
+Available memory.
+Storage.
+Supported precision formats.
+Device platform.
+Model compatibility.
+Resource allocation.
+Hardware information must be treated as an estimate where exact values cannot be obtained.
+Use allocation tests, conservative estimates and runtime monitoring.
+Adaptive execution
+Automatically configure:
+Model selection.
+Model quantization.
+CPU or GPU backend.
+Context size.
+KV cache.
+Batch size.
+Execution concurrency.
+Memory allocation.
+Agent scheduling.
+Background learning priority.
+Resource priorities
+Active user interaction.
+Current foreground task.
+Required verification.
+Knowledge indexing.
+Background learning.
+Optional neural training.
+Background workloads must reduce their resource consumption or pause when necessary.
+Users must be able to configure resource limits.
+
+5. UNIVERSAL LOCAL TRAINING SYSTEM
+Local neural training must be a genuine capability of Valdevra AI.
+Training must be possible on low-resource laptops, including CPU-only computers, while scaling to more powerful devices.
+Do not impose a powerful GPU as a universal requirement.
+However, never promise that a small laptop can train a large language model efficiently. Model size, available memory, training data and compute determine what is practical.
+5.1 CPU Training Backend
+Implement a real TypeScript CPU training backend.
+It must support:
+Forward propagation.
+Backpropagation.
+Gradient calculation.
+Loss functions.
+Weight updates.
+Optimizers.
+Training loops.
+Validation.
+Checkpoint creation.
+Implement a CPU reference path that can be tested independently.
+5.2 GPU Training Backend
+Implement custom WebGPU/WGSL training kernels where supported.
+Use GPU acceleration for appropriate operations.
+Validate GPU calculations against CPU reference implementations.
+5.3 Adaptive training
+Support:
+Small batch sizes.
+Gradient accumulation.
+Memory-conscious optimizers.
+Dataset streaming.
+Adaptive sequence lengths.
+Precision selection.
+Checkpointing.
+Interrupted training.
+Training recovery.
+Resource monitoring.
+Automatic workload adjustment.
+Implement activation checkpointing where practical and beneficial.
+5.4 Training modes
+Provide:
+Small-model training from random initialization.
+Local fine-tuning of compatible pretrained models.
+Small specialized neural models.
+Controlled experimentation.
+Knowledge and experience learning without neural weight updates.
+Do not confuse dataset preparation, knowledge acquisition or synthetic example generation with actual neural training.
+5.5 Training controls
+Users must control:
+Whether training is enabled.
+Training time.
+CPU/GPU usage limits.
+Memory limits.
+Background priority.
+Dataset selection.
+Checkpoint location.
+Training objectives.
+Validation requirements.
+Ordinary user devices must not be silently used for training.
+Training must be optional, transparent and permission-based.
+
+6. ADVANCED SOFTWARE ENGINEERING ENGINE
+This is one of Valdevra AI's most important capabilities.
+The product must provide serious software engineering assistance even on low-resource devices.
+Do not make the entire coding capability dependent on a single large neural model.
+Combine neural generation with programming knowledge, repository intelligence, symbolic reasoning, deterministic development tools, agents and independent verification.
+6.1 Programming capabilities
+Support the development of:
+Complete applications.
+Frontend systems.
+Backend services.
+APIs.
+Databases.
+Developer tools.
+Libraries.
+Frameworks.
+Complex multi-module systems.
+Desktop applications.
+Browser applications.
+Web technologies.
+Automated testing systems.
+Programming languages
+Design language support to include:
+TypeScript.
+JavaScript.
+Python.
+Rust.
+C.
+C++.
+Java.
+Go.
+PHP.
+SQL.
+HTML.
+CSS.
+WGSL.
+Additional languages through modular language adapters.
+Technologies and frameworks
+Prioritize:
+React.
+Next.js.
+Node.js.
+Modern TypeScript.
+WebGPU.
+WebAssembly.
+Browser APIs.
+Modern CSS.
+Backend architectures.
+Database technologies.
+Build systems.
+Testing frameworks.
+Do not claim complete framework support until the relevant knowledge, tools and evaluations exist.
+6.2 Repository Intelligence
+Valdevra must inspect actual software projects before modifying them.
+Understand:
+File and directory structure.
+Programming languages.
+Frameworks.
+Dependencies.
+Entry points.
+Modules.
+Imports and exports.
+Configuration.
+Build scripts.
+Tests.
+Architectural conventions.
+Relevant documentation.
+Use syntax-aware parsing and language-specific tooling where available.
+Build project indexes to avoid repeatedly processing entire repositories.
+6.3 Advanced Code Generation
+The engine must support:
+Complete source files.
+Multi-file changes.
+Module generation.
+API implementation.
+Component generation.
+Refactoring.
+Architecture generation.
+Dependency-aware modifications.
+Error correction.
+Test generation.
+Documentation generation.
+Use project context and retrieved documentation rather than relying exclusively on the neural model's internal knowledge.
+6.4 Architecture Intelligence
+Support:
+Requirements analysis.
+Architecture selection.
+Component decomposition.
+Module boundaries.
+Data flow.
+Dependency planning.
+Database design.
+API contracts.
+Security architecture.
+Performance analysis.
+Scalability considerations.
+Generate implementation plans before large changes.
+6.5 Debugging Intelligence
+Implement a debugging workflow that:
+Collects the error and relevant context.
+Identifies affected files.
+Analyzes stack traces.
+Inspects dependencies.
+Forms candidate explanations.
+Tests hypotheses where possible.
+Proposes or applies authorized repairs.
+Runs validation.
+Reports unresolved problems.
+Do not claim a bug is fixed until relevant verification succeeds.
+6.6 Code Verification
+Use available local tools:
+TypeScript compiler.
+Linters.
+Static analysis.
+Unit tests.
+Integration tests.
+Build systems.
+Security checks.
+Dependency validation.
+Runtime testing.
+Performance testing.
+Tool availability must be detected rather than assumed.
+Clearly distinguish:
+Generated code.
+Reviewed code.
+Compiled code.
+Tested code.
+Verified code.
+6.7 Advanced Coding on Low-Resource Hardware
+Preserve programming usefulness on modest devices through:
+Smaller quantized local models.
+Context-aware retrieval.
+Project indexing.
+Intelligent context compression.
+Task decomposition.
+Sequential agent execution.
+Incremental generation.
+Selective file inspection.
+Local deterministic tools.
+Reusable programming knowledge.
+Cached documentation.
+Resource-aware verification.
+Use a smaller model for suitable subtasks and stronger local configurations when hardware allows.
+Do not imply that retrieval or agents can entirely replace neural capability. Their purpose is to make the available model more effective.
+Advanced software engineering must be evaluated using real coding tasks, multi-file projects, compilation, tests and benchmark results.
+
+7. ADAPTIVE MODEL FAMILY
+Create a modular model family with three initial configurations.
+Nano
+Designed for:
+Low-resource laptops.
+CPU-only execution.
+Small memory budgets.
+Basic and intermediate tasks.
+Shorter context configurations.
+Lightweight coding and reasoning.
+Core
+Designed for:
+Mainstream laptops.
+More demanding conversation.
+Advanced programming assistance.
+Larger context.
+More complex reasoning.
+Multi-step agent workflows.
+Pro
+Designed for:
+High-performance local hardware.
+Larger compatible models.
+Complex software engineering.
+Longer context.
+More demanding local workloads.
+These are product configurations, not guarantees of equal capability.
+The same hybrid intelligence infrastructure should support all three.
+Do not artificially restrict functionality when deterministic tools, retrieval and reasoning can perform the task without a larger neural model.
+
+8. MODEL IMPORT, STORAGE AND MANAGEMENT
+Build an independent Model Manager.
+Responsibilities:
+Model discovery.
+Local model acquisition.
+Model installation.
+Compatibility checks.
+Architecture detection.
+Tokenizer validation.
+Weight mapping.
+Quantization.
+Model versioning.
+Integrity checks.
+Loading and unloading.
+Checkpoint management.
+Model comparison.
+Local storage management.
+Imported models must undergo:
+Architecture compatibility validation.
+Tokenizer compatibility validation.
+Weight mapping validation.
+Numerical equivalence tests where applicable.
+Provenance checks.
+License review.
+Never assume that any downloaded model is compatible.
+Support importing and specializing compatible pretrained models as well as training small models from random initialization.
+Distillation must involve actual mathematical optimization and weight updates. Teacher-generated examples are training data, not trained neural weights.
+
+9. TEMPORARY TEACHER AI POLICY
+Teacher AI may be used during development only.
+Its purpose is to help create initial development resources, such as:
+Synthetic datasets.
+Training examples.
+Programming examples.
+Documentation.
+Reasoning exercises.
+Evaluation datasets.
+Candidate strategies.
+Distillation material.
+Initial knowledge packages.
+Teacher AI must never become part of the finished runtime architecture.
+After the development resources are validated and incorporated, Valdevra AI must operate independently.
+Prohibit:
+Runtime teacher AI dependencies.
+Remote teacher inference.
+Remote teacher reasoning.
+Remote teacher-assisted user conversations.
+Automatic remote fallback.
+The final product must not require a teacher AI to operate, learn or improve.
+
+10. CHAT PRO — PRIMARY USER EXPERIENCE
+Build Chat Pro as the principal user-facing experience of Valdevra AI.
+It must be beautiful, professional, premium, responsive and fully functional.
+It must not be a decorative chatbot mockup.
+Every visible interactive element must perform its intended action.
+10.1 Visual identity
+Create a distinctive visual identity for Valdevra AI.
+Design principles:
+Professional.
+Modern.
+Elegant.
+Minimalist.
+Premium.
+Technically sophisticated.
+Consistent.
+Accessible.
+Comfortable for long working sessions.
+Support dark and light themes.
+Use refined typography, balanced spacing, clear visual hierarchy, restrained animations and consistent iconography.
+Avoid excessive futuristic decoration, unnecessary gradients and clutter.
+10.2 Main Chat Pro interface
+Include:
+Welcome screen.
+Conversation history.
+New conversation.
+Conversation search.
+Conversation organization.
+Project selection.
+Message composition.
+Streaming responses.
+Markdown rendering.
+Code rendering.
+Syntax highlighting.
+Tables.
+Mathematical notation.
+File attachments.
+Context management.
+Model selection.
+Local runtime status.
+Relevant knowledge references.
+Agent activity.
+Memory controls.
+Learning activity.
+10.3 Message functionality
+Support:
+Copy.
+Edit.
+Regenerate.
+Delete.
+Retry.
+Export.
+Code copying.
+Code block interaction.
+Conversation continuation.
+Context-aware responses.
+10.4 Programming experience
+Provide an excellent coding experience:
+Syntax-highlighted code.
+Language identification.
+Copyable code.
+Multi-file outputs.
+Code diffs.
+File creation and modification.
+Project-aware responses.
+Test execution results.
+Error presentation.
+Verification status.
+10.5 Agent transparency
+Show useful operational information, such as:
+Current task.
+Selected agent.
+Progress.
+Tools being used.
+Verification status.
+Resource usage.
+Errors and recovery.
+Do not expose hidden chain-of-thought or private internal reasoning traces.
+Present concise explanations and meaningful execution summaries instead.
+10.6 Real functionality
+Never implement fake:
+Model loading.
+GPU usage.
+Training progress.
+Learning progress.
+Agent execution.
+Verification results.
+File operations.
+Streaming.
+Memory persistence.
+Connect every feature to a real service.
+If a feature is not implemented, communicate its status honestly.
+
+11. COMPLETE PRODUCT NAVIGATION
+Design the application to support the following independent workspaces:
+Chat Pro.
+Projects.
+Research.
+Neural Intelligence.
+Knowledge Base.
+Reasoning Engine.
+Autonomous Agents.
+Self-Learning.
+Memory.
+Model Manager.
+Local Runtime.
+Advanced Software Engineering.
+Training Studio.
+Performance and Diagnostics.
+Settings.
+These workspaces must connect to shared intelligence services rather than duplicating their functionality.
+Implement navigation progressively, but preserve the architecture for future expansion.
+
+12. BROWSER AND DESKTOP ARCHITECTURE
+Valdevra AI must support browser and desktop deployment.
+Both environments must use shared intelligence contracts and compatible model and knowledge formats.
+Browser
+Use appropriate browser technologies:
+TypeScript.
+Web Workers.
+WebGPU.
+IndexedDB.
+Cache Storage.
+OPFS where supported.
+Browser-based resource monitoring.
+Controlled local file access.
+Do not assume that browser APIs expose exact hardware memory values.
+Desktop
+Implement:
+Local model storage.
+Controlled filesystem access.
+Secure local application storage.
+Sandboxed development tools.
+Controlled process execution.
+Hardware detection.
+WebGPU or approved custom compute adapters.
+Local checkpoint management.
+Use an explicit permission system for file modifications, command execution and other sensitive actions.
+Shared architecture
+Create shared contracts for:
+Neural models.
+Tensor operations.
+Inference.
+Training.
+Knowledge.
+Memory.
+Reasoning.
+Agents.
+Verification.
+Storage.
+Events.
+Runtime capabilities.
+Avoid duplicating business logic between browser and desktop.
+
+13. STORAGE AND DATA ARCHITECTURE
+All application intelligence data must remain under local user control.
+Use appropriate storage adapters.
+Browser storage
+IndexedDB.
+Cache Storage.
+OPFS where supported.
+Desktop storage
+Application-managed local directories.
+Transactional storage.
+Secure local files where supported.
+Logical data organization
+valdevra-ai/
+│
+├── models/
+│   ├── nano/
+│   ├── core/
+│   ├── pro/
+│   ├── tokenizers/
+│   └── checkpoints/
+│
+├── knowledge/
+│   ├── general/
+│   ├── programming/
+│   ├── web-development/
+│   ├── mathematics/
+│   └── validated/
+│
+├── memory/
+│   ├── conversations/
+│   ├── projects/
+│   ├── experiences/
+│   └── procedures/
+│
+├── reasoning/
+│   ├── rules/
+│   ├── graphs/
+│   └── strategies/
+│
+├── agents/
+│   ├── definitions/
+│   ├── permissions/
+│   └── histories/
+│
+├── learning/
+│   ├── exercises/
+│   ├── candidates/
+│   ├── validated/
+│   └── reports/
+│
+├── training/
+│   ├── datasets/
+│   ├── experiments/
+│   └── checkpoints/
+│
+└── evaluations/
+    ├── benchmarks/
+    ├── regressions/
+    └── reports/
+This represents a logical organization. Adapt physical storage to each platform.
+Implement:
+Atomic writes.
+Checksums.
+Versioning.
+Data migrations.
+Snapshots.
+Recovery.
+Rollback.
+Integrity validation.
+
+14. PUBLIC API AND INTERNAL CONTRACTS
+Design Valdevra AI as a modular product with a stable public TypeScript API.
+Illustrative API:
+interface ValdevraAI {
+  initialize(): Promise<void>;
+
+  chat: {
+    send(input: ChatInput): AsyncIterable<ChatEvent>;
+  };
+
+  models: {
+    list(): Promise<ModelInfo[]>;
+    load(modelId: string): Promise<void>;
+    unload(modelId: string): Promise<void>;
+  };
+
+  knowledge: {
+    search(query: string): Promise<KnowledgeResult[]>;
+    add(input: KnowledgeInput): Promise<void>;
+  };
+
+  memory: {
+    search(query: string): Promise<MemoryResult[]>;
+    save(input: MemoryInput): Promise<void>;
+  };
+
+  agents: {
+    execute(input: AgentTask): Promise<AgentResult>;
+    cancel(taskId: string): Promise<void>;
+  };
+
+  learning: {
+    start(input: LearningTask): Promise<void>;
+    pause(): Promise<void>;
+    resume(): Promise<void>;
+  };
+
+  training: {
+    start(input: TrainingConfig): Promise<TrainingSession>;
+    stop(sessionId: string): Promise<void>;
+  };
+
+  runtime: {
+    getCapabilities(): Promise<RuntimeCapabilities>;
+    getStatus(): Promise<RuntimeStatus>;
+  };
+
+  shutdown(): Promise<void>;
+}
+This is an architectural example, not a claim that these methods already exist.
+Define actual schemas, errors, lifecycle events, cancellation behavior and compatibility rules before implementation.
+Keep the public API independent of the Chat Pro interface.
+
+15. SECURITY, PRIVACY AND PERMISSIONS
+Security must be integrated into every subsystem.
+Implement:
+Local data protection.
+Permission-based file access.
+Sandboxed code execution.
+Resource limits.
+File path restrictions.
+Safe upload handling.
+Input validation.
+Dependency risk checks.
+Integrity verification.
+Provenance tracking.
+Audit logs.
+Agent permission controls.
+Treat retrieved documentation, external content, uploaded files and generated code as untrusted data.
+Prompt injection must never override system permissions or local execution policies.
+Generated code must never execute automatically merely because an AI generated it.
+Require explicit authorization for destructive operations, sensitive file changes, command execution and dependency installation where appropriate.
+Never silently collect or upload private user data.
+
+16. MONOREPO AND CODE ORGANIZATION
+Use a modular TypeScript monorepo.
+Suggested organization:
+valdevra-ai/
+│
+├── apps/
+│   ├── chat-pro/
+│   ├── browser/
+│   └── desktop/
+│
+├── packages/
+│   ├── neural-core/
+│   ├── tensor-engine/
+│   ├── cpu-backend/
+│   ├── webgpu-backend/
+│   ├── model-loader/
+│   ├── tokenizer/
+│   └── inference/
+│
+├── intelligence/
+│   ├── orchestrator/
+│   ├── knowledge-engine/
+│   ├── knowledge-compiler/
+│   ├── retrieval/
+│   ├── reasoning-engine/
+│   ├── memory-engine/
+│   ├── experience-engine/
+│   ├── agent-engine/
+│   ├── learning-engine/
+│   ├── evaluation-engine/
+│   └── verification-engine/
+│
+├── engineering/
+│   ├── code-intelligence/
+│   ├── repository-analysis/
+│   ├── code-generation/
+│   ├── debugging/
+│   ├── testing/
+│   └── sandbox/
+│
+├── training/
+│   ├── dataset-tools/
+│   ├── optimizer/
+│   ├── distillation/
+│   └── checkpoints/
+│
+├── storage/
+│   ├── browser-storage/
+│   ├── desktop-storage/
+│   ├── model-storage/
+│   └── knowledge-storage/
+│
+├── shared/
+│   ├── contracts/
+│   ├── schemas/
+│   ├── events/
+│   └── utilities/
+│
+└── tests/
+    ├── unit/
+    ├── integration/
+    ├── numerical/
+    ├── security/
+    ├── performance/
+    └── regression/
+Adapt this structure to the existing repository where appropriate. Do not restructure working code unnecessarily.
+
+17. PERFORMANCE AND QUALITY REQUIREMENTS
+Performance must be measured on actual hardware.
+Evaluate:
+Model loading time.
+First-token latency.
+Token generation speed.
+Memory consumption.
+CPU utilization.
+GPU utilization where measurable.
+Context performance.
+Knowledge retrieval latency.
+Agent execution time.
+Training throughput.
+Storage performance.
+Browser responsiveness.
+Desktop responsiveness.
+Optimize incrementally.
+Do not sacrifice correctness for benchmark numbers.
+Maintain a CPU reference implementation for numerical comparisons.
+Test GPU and CPU operations for consistency.
+For training, implement gradient checks and loss validation where appropriate.
+For neural inference, test tokenizer correctness, model loading, numerical stability, KV cache behavior and generation correctness.
+
+18. DEVELOPMENT ROADMAP
+Build Valdevra AI in deliberate, testable stages.
+Phase 1 — Foundation
+Inspect the repository.
+Inspect Valdevra.js.
+Define architecture.
+Establish project identity.
+Define contracts.
+Implement local-only policy enforcement.
+Establish storage and logging.
+Create the development environment.
+Phase 2 — Neural Core
+Tensor engine.
+CPU backend.
+WGSL/WebGPU backend.
+Tokenizer.
+Model loader.
+Transformer inference.
+Sampling.
+KV cache.
+Model management.
+Phase 3 — Adaptive Runtime
+Hardware detection.
+Resource monitoring.
+Backend selection.
+Model compatibility.
+Memory-aware execution.
+Adaptive scheduling.
+Phase 4 — Knowledge Intelligence
+Knowledge compiler.
+Local storage.
+Indexing.
+Retrieval.
+Provenance.
+Quality evaluation.
+Phase 5 — Symbolic Reasoning
+Rule engine.
+Knowledge graphs.
+Constraint handling.
+Planning.
+Contradiction detection.
+Phase 6 — Memory and Experience
+Conversation memory.
+Project memory.
+Experience records.
+Retrieval.
+User controls.
+Phase 7 — Autonomous Agents
+Agent definitions.
+Task planning.
+Coordination.
+Tool permissions.
+Execution lifecycle.
+Verification.
+Phase 8 — Advanced Software Engineering
+Repository analysis.
+Code intelligence.
+Programming knowledge.
+Code generation.
+Debugging.
+Refactoring.
+Testing.
+Code review.
+Phase 9 — Training and Self-Improvement
+CPU training.
+GPU training.
+Checkpointing.
+Dataset tools.
+Local fine-tuning.
+Knowledge learning.
+Experience learning.
+Candidate validation.
+Regression evaluation.
+Phase 10 — Verification and Security
+Independent evaluation.
+Security testing.
+Permission enforcement.
+Regression suites.
+Offline verification.
+Resource limits.
+Phase 11 — Chat Pro
+Complete design system.
+Responsive interface.
+Conversations.
+Projects.
+Code experience.
+Agent activity.
+Memory controls.
+Runtime visibility.
+Settings.
+Phase 12 — Production Delivery
+Browser deployment.
+Desktop packaging.
+Offline installation.
+Model acquisition.
+Storage reliability.
+Performance optimization.
+Documentation.
+Release validation.
+Each phase must produce working, testable software.
+Do not move forward by simply creating placeholder files or interfaces.
+
+19. NON-NEGOTIABLE ENGINEERING RULES
+Valdevra AI must remain an independent product.
+Permanent local-only inference must never be compromised.
+No cloud AI inference or remote fallback.
+No runtime teacher AI.
+Use TypeScript as the primary implementation language.
+Use custom WGSL kernels for GPU acceleration.
+Do not introduce third-party AI inference frameworks or hosted AI runtimes.
+Build genuine CPU and GPU execution paths.
+Support real local training at appropriately sized workloads.
+Support low-resource devices through adaptive execution.
+Make advanced software engineering a core capability.
+Separate neural inference from knowledge and experience learning.
+Require validation before accepting self-generated discoveries.
+Never claim unverified functionality works.
+Never fabricate hardware capabilities or benchmark results.
+Never create fake training, agent or inference activity.
+Never execute generated code without authorization and safety controls.
+Maintain modular, typed, documented and testable architecture.
+Preserve compatibility between browser and desktop.
+Prioritize a reliable working implementation over superficial feature count.
+
+20. ACCEPTANCE CRITERIA
+Valdevra AI must not be considered complete merely because the interface looks finished.
+The finished product must demonstrate:
+Local AI
+Neural inference works locally.
+Model weights are stored locally.
+No remote inference endpoints are required.
+Offline operation works after model acquisition.
+No cloud fallback exists.
+Hybrid intelligence
+Neural generation works.
+Knowledge retrieval works.
+Symbolic reasoning works.
+Memory persists locally.
+Agents execute real tasks.
+Verification evaluates actual results.
+Learning and training
+Knowledge learning stores validated information.
+Experience learning records real outcomes.
+CPU training performs genuine weight updates.
+GPU training works where supported.
+Checkpoints recover interrupted sessions.
+Evaluation detects regressions.
+Background learning respects resource limits.
+Advanced software engineering
+Real repositories can be inspected.
+Code can be generated and modified.
+Multi-file changes are supported.
+Local compilers and tests can validate changes.
+Debugging uses real error evidence.
+Coding capabilities are evaluated through real tasks.
+Low-resource operation
+CPU-only execution is supported.
+Smaller models can be selected.
+Memory-aware execution works.
+Training workloads adapt to hardware.
+Agent concurrency adapts to resources.
+The system communicates limitations honestly.
+Product experience
+Chat Pro is fully functional.
+Conversations persist.
+Projects work.
+Model controls work.
+Code interactions work.
+Agent status reflects real execution.
+Memory and learning controls work.
+Browser and desktop environments are tested.
+Security
+Permissions are enforced.
+Generated code is not executed without authorization.
+Local data remains under user control.
+No silent data upload occurs.
+Model and knowledge integrity is validated.
+
+21. FINAL IMPLEMENTATION INSTRUCTION
+Begin by inspecting the actual project repository and the complete Valdevra.js environment.
+Do not assume existing file structures, APIs, components, dependencies or capabilities.
+Produce an implementation assessment identifying:
+Existing functionality.
+Existing architecture.
+Reusable components.
+Missing systems.
+Technical constraints.
+Compatibility issues.
+Required dependencies.
+Risks.
+Recommended implementation sequence.
+Then implement Valdevra AI progressively.
+For every subsystem:
+Define its purpose.
+Design its contracts.
+Implement its actual functionality.
+Integrate it with the wider architecture.
+Test it independently.
+Test its integration.
+Document it.
+Report what is genuinely complete and what remains.
+Do not generate an enormous collection of disconnected placeholder files.
+Do not claim completion without evidence.
+Do not replace real AI inference with hardcoded responses.
+Do not simulate training or autonomous learning.
+Do not create decorative controls that have no working behavior.
+When a capability is technically impossible or impractical on the current hardware, explain why and implement the best compatible alternative without violating the permanent local-only policy.
+THE FINAL VISION
+Build Valdevra AI as an independent, intelligent, adaptive and continuously improving local AI platform.
+It should combine neural intelligence, knowledge, reasoning, memory, experience, autonomous agents, software engineering, verification and adaptive execution into one coherent product.
+It must scale from low-resource laptops to powerful workstations.
+It must support genuine local training, useful advanced coding capabilities and increasingly sophisticated knowledge and experience learning.
+Its main interface, Chat Pro, must provide an exceptional user experience while the underlying intelligence remains modular and independent.
+Valdevra AI must own its intelligence architecture, its local execution, its knowledge infrastructure, its memory, its learning systems, its software engineering capabilities and its entire product experience.
+No cloud inference. No remote AI dependency. No simulated intelligence. One independent product: VALDEVRA AI.
+
